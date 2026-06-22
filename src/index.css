@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #fbf9f4;
+  --color-gold-100: #f5f0e1;
+  --color-gold-200: #eadebe;
+  --color-gold-300: #dfcb9a;
+  --color-gold-400: #d3b474;
+  --color-gold-500: #c19c53;
+  --color-gold-600: #ad8442;
+  --color-gold-700: #906935;
+  --color-gold-800: #76532e;
+  --color-gold-900: #624429;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #0b0c10;
+  color: #f1f3f5;
+  overflow-x: hidden;
+}
+
+/* Luxury customized thin scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0f14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232833;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c19c53;
+}
+
+/* Animations and decorative lines */
+.luxury-underline {
+  position: relative;
+}
+.luxury-underline::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--color-gold-400);
+  transform-origin: bottom right;
+  transition: transform 0.4s ease-out;
+}
+.luxury-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Subtle Shimmer for luxury elements */
+@keyframes goldShimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-gold {
+  background: linear-gradient(90deg, #161a23 25%, #2a2212 50%, #161a23 75%);
+  background-size: 200% 100%;
+  animation: goldShimmer 3s infinite linear;
+}

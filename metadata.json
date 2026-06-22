@@ -1,0 +1,6 @@
+{
+  "name": "Nemofum Fragrances",
+  "description": "An exquisite multi-screen interactive experience for Nemofum Fragrances. Embark on a sensory journey through our virtual boutique, the limited-edition Star Collection, the heritage of Grasse, and craft your own bespoke scent profile with our AI Olfactory Curator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
